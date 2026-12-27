@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <button id="themeBtn">🌙 Dark Mode</button>
+
+        <h1>🌦️ Weather Dashboard</h1>
+        <p>Check the live weather of any city!</p>
+
+        <form id="weatherForm">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                required
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message"></p>
+
+        <div class="weather-card" id="weatherCard" hidden>
+
+            <h2 id="cityName"></h2>
+            <h1 id="temperature"></h1>
+            <h3 id="condition"></h3>
+
+            <div class="details">
+
+                <div class="detail">
+                    <span>💧 Humidity</span>
+                    <h3 id="humidity"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨 Wind Speed</span>
+                    <h3 id="wind"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️ Feels Like</span>
+                    <h3 id="feelsLike"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌅 Sunrise</span>
+                    <h3 id="sunrise"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌇 Sunset</span>
+                    <h3 id="sunset"></h3>
+                </div>
+
+            </div>
+
+            <div class="forecast-section">
+                <h2>📅 5-Day Forecast</h2>
+                <div id="forecastContainer" class="forecast-container"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
